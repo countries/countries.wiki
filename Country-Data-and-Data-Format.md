@@ -18,7 +18,7 @@ US:
   latitude: 38 00 N
   longitude: 97 00 W
   name: United States
-  names: # Slang Names
+  names: # Slang Names, and aliases
   - The States
   national_destination_code_lengths:
   - 3
